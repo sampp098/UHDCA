@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="HDC_test_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="HDC_test" />
+            <top_module name="\$unit_HDC_test_sv " />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="291.666 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,141.667 ns"></ZoomEndTime>
+      <Cursor1Time time="1,000.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="219"></NameColumnWidth>
+      <ValueColumnWidth column_width="94"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="18" />
+   <wave_markers>
+      <marker time="5850000" label="" />
+      <marker time="37548333" label="" />
+   </wave_markers>
+   <wvobject fp_name="group17" type="group">
+      <obj_property name="label">control</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/reset" type="logic">
+         <obj_property name="ElementShortName">reset</obj_property>
+         <obj_property name="ObjectShortName">reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/PC" type="array">
+         <obj_property name="ElementShortName">PC[6:0]</obj_property>
+         <obj_property name="ObjectShortName">PC[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/opcode" type="array">
+         <obj_property name="ElementShortName">opcode[4:0]</obj_property>
+         <obj_property name="ObjectShortName">opcode[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/addr1" type="array">
+         <obj_property name="ElementShortName">addr1[6:0]</obj_property>
+         <obj_property name="ObjectShortName">addr1[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/wr_en1" type="logic">
+         <obj_property name="ElementShortName">wr_en1</obj_property>
+         <obj_property name="ObjectShortName">wr_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/rd_en1" type="logic">
+         <obj_property name="ElementShortName">rd_en1</obj_property>
+         <obj_property name="ObjectShortName">rd_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/din1" type="array">
+         <obj_property name="ElementShortName">din1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">din1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/dout1" type="array">
+         <obj_property name="ElementShortName">dout1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">dout1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/input_reg0" type="array">
+         <obj_property name="ElementShortName">input_reg0[31:0]</obj_property>
+         <obj_property name="ObjectShortName">input_reg0[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/input_reg1" type="array">
+         <obj_property name="ElementShortName">input_reg1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">input_reg1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/input_reg2" type="array">
+         <obj_property name="ElementShortName">input_reg2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">input_reg2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/input_reg3" type="array">
+         <obj_property name="ElementShortName">input_reg3[31:0]</obj_property>
+         <obj_property name="ObjectShortName">input_reg3[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_sw_busy" type="logic">
+         <obj_property name="ElementShortName">ctrl_sw_busy</obj_property>
+         <obj_property name="ObjectShortName">ctrl_sw_busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_sw_cmd_valid" type="logic">
+         <obj_property name="ElementShortName">ctrl_sw_cmd_valid</obj_property>
+         <obj_property name="ObjectShortName">ctrl_sw_cmd_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_sw_wr_nrd" type="logic">
+         <obj_property name="ElementShortName">ctrl_sw_wr_nrd</obj_property>
+         <obj_property name="ObjectShortName">ctrl_sw_wr_nrd</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_sw_mem_select" type="array">
+         <obj_property name="ElementShortName">ctrl_sw_mem_select[1:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_sw_mem_select[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_wr_en_1" type="logic">
+         <obj_property name="ElementShortName">ctrl_wr_en_1</obj_property>
+         <obj_property name="ObjectShortName">ctrl_wr_en_1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_wr_en_2" type="logic">
+         <obj_property name="ElementShortName">ctrl_wr_en_2</obj_property>
+         <obj_property name="ObjectShortName">ctrl_wr_en_2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_rd_en_1" type="logic">
+         <obj_property name="ElementShortName">ctrl_rd_en_1</obj_property>
+         <obj_property name="ObjectShortName">ctrl_rd_en_1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_rd_en_2" type="logic">
+         <obj_property name="ElementShortName">ctrl_rd_en_2</obj_property>
+         <obj_property name="ObjectShortName">ctrl_rd_en_2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_addr1" type="array">
+         <obj_property name="ElementShortName">ctrl_addr1[6:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_addr1[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_addr2" type="array">
+         <obj_property name="ElementShortName">ctrl_addr2[6:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_addr2[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_xor_in_valids" type="array">
+         <obj_property name="ElementShortName">ctrl_xor_in_valids[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_xor_in_valids[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_xor_Load_A_nBs" type="array">
+         <obj_property name="ElementShortName">ctrl_xor_Load_A_nBs[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_xor_Load_A_nBs[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_rot_in_valids" type="array">
+         <obj_property name="ElementShortName">ctrl_rot_in_valids[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_rot_in_valids[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_rot_load_carry_in" type="array">
+         <obj_property name="ElementShortName">ctrl_rot_load_carry_in[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_rot_load_carry_in[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_rot_amounts" type="array">
+         <obj_property name="ElementShortName">ctrl_rot_amounts[2:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_rot_amounts[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_psum_in_valids" type="array">
+         <obj_property name="ElementShortName">ctrl_psum_in_valids[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_psum_in_valids[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_psum_reloads" type="array">
+         <obj_property name="ElementShortName">ctrl_psum_reloads[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_psum_reloads[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_maj_in_valids" type="array">
+         <obj_property name="ElementShortName">ctrl_maj_in_valids[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_maj_in_valids[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_maj_load_Ts" type="array">
+         <obj_property name="ElementShortName">ctrl_maj_load_Ts[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_maj_load_Ts[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_maj_T" type="array">
+         <obj_property name="ElementShortName">ctrl_maj_T[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_maj_T[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_bcache_In_sels" type="array">
+         <obj_property name="ElementShortName">ctrl_bcache_In_sels[1:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_bcache_In_sels[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/ctrl_intcache_In_sels" type="array">
+         <obj_property name="ElementShortName">ctrl_intcache_In_sels[0:0]</obj_property>
+         <obj_property name="ObjectShortName">ctrl_intcache_In_sels[0:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/inst_A" type="array">
+         <obj_property name="ElementShortName">inst_A[12:0]</obj_property>
+         <obj_property name="ObjectShortName">inst_A[12:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/inst_B" type="array">
+         <obj_property name="ElementShortName">inst_B[12:0]</obj_property>
+         <obj_property name="ObjectShortName">inst_B[12:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/inst_C" type="array">
+         <obj_property name="ElementShortName">inst_C[12:0]</obj_property>
+         <obj_property name="ObjectShortName">inst_C[12:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/inst_D" type="array">
+         <obj_property name="ElementShortName">inst_D[12:0]</obj_property>
+         <obj_property name="ObjectShortName">inst_D[12:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/LOOP_cnt" type="array">
+         <obj_property name="ElementShortName">LOOP_cnt[12:0]</obj_property>
+         <obj_property name="ObjectShortName">LOOP_cnt[12:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/src_tmp" type="array">
+         <obj_property name="ElementShortName">src_tmp[12:0]</obj_property>
+         <obj_property name="ObjectShortName">src_tmp[12:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/dst_tmp" type="array">
+         <obj_property name="ElementShortName">dst_tmp[12:0]</obj_property>
+         <obj_property name="ObjectShortName">dst_tmp[12:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/execute_state" type="other">
+         <obj_property name="ElementShortName">execute_state</obj_property>
+         <obj_property name="ObjectShortName">execute_state</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/cstate" type="other">
+         <obj_property name="ElementShortName">cstate</obj_property>
+         <obj_property name="ObjectShortName">cstate</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group56" type="group">
+      <obj_property name="label">i_cache</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/addr1" type="array">
+         <obj_property name="ElementShortName">addr1[6:0]</obj_property>
+         <obj_property name="ObjectShortName">addr1[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/wr_en1" type="logic">
+         <obj_property name="ElementShortName">wr_en1</obj_property>
+         <obj_property name="ObjectShortName">wr_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/rd_en1" type="logic">
+         <obj_property name="ElementShortName">rd_en1</obj_property>
+         <obj_property name="ObjectShortName">rd_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/din1" type="array">
+         <obj_property name="ElementShortName">din1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">din1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/dout1" type="array">
+         <obj_property name="ElementShortName">dout1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">dout1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/addr2" type="array">
+         <obj_property name="ElementShortName">addr2[6:0]</obj_property>
+         <obj_property name="ObjectShortName">addr2[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/rd_en2" type="logic">
+         <obj_property name="ElementShortName">rd_en2</obj_property>
+         <obj_property name="ObjectShortName">rd_en2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/dout2" type="array">
+         <obj_property name="ElementShortName">dout2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">dout2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/mem" type="array">
+         <obj_property name="ElementShortName">mem[0:127][31:0]</obj_property>
+         <obj_property name="ObjectShortName">mem[0:127][31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/C_S_AXIS_input_TDATA_WIDTH" type="other">
+         <obj_property name="ElementShortName">C_S_AXIS_input_TDATA_WIDTH</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXIS_input_TDATA_WIDTH</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/i_cache_port2_data_size" type="other">
+         <obj_property name="ElementShortName">i_cache_port2_data_size</obj_property>
+         <obj_property name="ObjectShortName">i_cache_port2_data_size</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/i_cache_depth" type="other">
+         <obj_property name="ElementShortName">i_cache_depth</obj_property>
+         <obj_property name="ObjectShortName">i_cache_depth</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/control_0/U0/U_Icache/i_cache_depth_clogb2" type="other">
+         <obj_property name="ElementShortName">i_cache_depth_clogb2</obj_property>
+         <obj_property name="ObjectShortName">i_cache_depth_clogb2</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group72" type="group">
+      <obj_property name="label">Switch</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/U0/cstate" type="other">
+         <obj_property name="ElementShortName">cstate</obj_property>
+         <obj_property name="ObjectShortName">cstate</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/cmd_valid" type="logic">
+         <obj_property name="ElementShortName">cmd_valid</obj_property>
+         <obj_property name="ObjectShortName">cmd_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/wr_nrd" type="logic">
+         <obj_property name="ElementShortName">wr_nrd</obj_property>
+         <obj_property name="ObjectShortName">wr_nrd</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/mem_select" type="array">
+         <obj_property name="ElementShortName">mem_select[1:0]</obj_property>
+         <obj_property name="ObjectShortName">mem_select[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/busy" type="logic">
+         <obj_property name="ElementShortName">busy</obj_property>
+         <obj_property name="ObjectShortName">busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/s_axis_input_aclk" type="logic">
+         <obj_property name="ElementShortName">s_axis_input_aclk</obj_property>
+         <obj_property name="ObjectShortName">s_axis_input_aclk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/s_axis_input_aresetn" type="logic">
+         <obj_property name="ElementShortName">s_axis_input_aresetn</obj_property>
+         <obj_property name="ObjectShortName">s_axis_input_aresetn</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/data_in1" type="array">
+         <obj_property name="ElementShortName">data_in1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">data_in1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/data_in2" type="array">
+         <obj_property name="ElementShortName">data_in2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">data_in2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/data_in3" type="array">
+         <obj_property name="ElementShortName">data_in3[31:0]</obj_property>
+         <obj_property name="ObjectShortName">data_in3[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/data_in4" type="array">
+         <obj_property name="ElementShortName">data_in4[31:0]</obj_property>
+         <obj_property name="ObjectShortName">data_in4[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/data_out" type="array">
+         <obj_property name="ElementShortName">data_out[31:0]</obj_property>
+         <obj_property name="ObjectShortName">data_out[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/wr_en" type="array">
+         <obj_property name="ElementShortName">wr_en[3:0]</obj_property>
+         <obj_property name="ObjectShortName">wr_en[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/rd_en" type="array">
+         <obj_property name="ElementShortName">rd_en[3:0]</obj_property>
+         <obj_property name="ObjectShortName">rd_en[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/addr" type="array">
+         <obj_property name="ElementShortName">addr[9:0]</obj_property>
+         <obj_property name="ObjectShortName">addr[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/m_axis_output" type="protoinst">
+         <obj_property name="ElementShortName">m_axis_output</obj_property>
+         <obj_property name="ObjectShortName">m_axis_output</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/stream_switch_0/s_axis_input" type="protoinst">
+         <obj_property name="children_use_element_short_name">true</obj_property>
+         <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
+         <obj_property name="EnumTransactionColorTable">fff,fff=blank</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+         <obj_property name="CustomSignalColor">#00E600</obj_property>
+         <obj_property name="Render_Data">/HDC_test/DUT/design_1_i/stream_switch_0/s_axis_input.streamWaveData</obj_property>
+         <obj_property name="Number_Overlay">2</obj_property>
+         <obj_property name="Overlay_Object_0">/HDC_test/DUT/design_1_i/stream_switch_0/s_axis_input.linkStarve</obj_property>
+         <obj_property name="Overlay_Color_0">#99E600</obj_property>
+         <obj_property name="Overlay_Object_1">/HDC_test/DUT/design_1_i/stream_switch_0/s_axis_input.linkStall</obj_property>
+         <obj_property name="Overlay_Color_1">#E64C00</obj_property>
+         <obj_property name="Detail_Data">/HDC_test/DUT/design_1_i/stream_switch_0/s_axis_input.streamTooltipData</obj_property>
+         <obj_property name="ElementShortName">s_axis_input</obj_property>
+         <obj_property name="ObjectShortName">s_axis_input</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group249" type="group">
+      <obj_property name="label">TOP</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/input_reg0" type="array">
+         <obj_property name="ElementShortName">input_reg0[31:0]</obj_property>
+         <obj_property name="ObjectShortName">input_reg0[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group473" type="group">
+      <obj_property name="label">binary_cache</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/addr1" type="array">
+         <obj_property name="ElementShortName">addr1[6:0]</obj_property>
+         <obj_property name="ObjectShortName">addr1[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/wr_en1" type="logic">
+         <obj_property name="ElementShortName">wr_en1</obj_property>
+         <obj_property name="ObjectShortName">wr_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/rd_en1" type="logic">
+         <obj_property name="ElementShortName">rd_en1</obj_property>
+         <obj_property name="ObjectShortName">rd_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/din1" type="array">
+         <obj_property name="ElementShortName">din1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">din1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/dout1" type="array">
+         <obj_property name="ElementShortName">dout1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">dout1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/addr2" type="array">
+         <obj_property name="ElementShortName">addr2[6:0]</obj_property>
+         <obj_property name="ObjectShortName">addr2[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/wr_en2" type="logic">
+         <obj_property name="ElementShortName">wr_en2</obj_property>
+         <obj_property name="ObjectShortName">wr_en2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/rd_en2" type="logic">
+         <obj_property name="ElementShortName">rd_en2</obj_property>
+         <obj_property name="ObjectShortName">rd_en2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/din2" type="array">
+         <obj_property name="ElementShortName">din2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">din2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/dout2" type="array">
+         <obj_property name="ElementShortName">dout2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">dout2[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/binary_cache_0/U0/mem" type="array">
+         <obj_property name="ElementShortName">mem[0:127][31:0]</obj_property>
+         <obj_property name="ObjectShortName">mem[0:127][31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group1035" type="group">
+      <obj_property name="label">XOR</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/XOR_PE_0/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/XOR_PE_0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/XOR_PE_0/in_valid" type="logic">
+         <obj_property name="ElementShortName">in_valid</obj_property>
+         <obj_property name="ObjectShortName">in_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/XOR_PE_0/load_A_nB" type="logic">
+         <obj_property name="ElementShortName">load_A_nB</obj_property>
+         <obj_property name="ObjectShortName">load_A_nB</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/XOR_PE_0/input" type="array">
+         <obj_property name="ElementShortName">input[31:0]</obj_property>
+         <obj_property name="ObjectShortName">input[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/XOR_PE_0/output" type="array">
+         <obj_property name="ElementShortName">output[31:0]</obj_property>
+         <obj_property name="ObjectShortName">output[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group1036" type="group">
+      <obj_property name="label">ROT</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/in_valid" type="logic">
+         <obj_property name="ElementShortName">in_valid</obj_property>
+         <obj_property name="ObjectShortName">in_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/reload_carry_in" type="logic">
+         <obj_property name="ElementShortName">reload_carry_in</obj_property>
+         <obj_property name="ObjectShortName">reload_carry_in</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/rot_amount" type="array">
+         <obj_property name="ElementShortName">rot_amount[2:0]</obj_property>
+         <obj_property name="ObjectShortName">rot_amount[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/input" type="array">
+         <obj_property name="ElementShortName">input[31:0]</obj_property>
+         <obj_property name="ObjectShortName">input[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/output" type="array">
+         <obj_property name="ElementShortName">output[31:0]</obj_property>
+         <obj_property name="ObjectShortName">output[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/U0/carry_out_tmp" type="array">
+         <obj_property name="ElementShortName">carry_out_tmp[7:0]</obj_property>
+         <obj_property name="ObjectShortName">carry_out_tmp[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/U0/carry_in_tmp" type="array">
+         <obj_property name="ElementShortName">carry_in_tmp[7:0]</obj_property>
+         <obj_property name="ObjectShortName">carry_in_tmp[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/U0/carry_out" type="array">
+         <obj_property name="ElementShortName">carry_out[7:0]</obj_property>
+         <obj_property name="ObjectShortName">carry_out[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/ROT_PE_0/U0/carry_out_list" type="array">
+         <obj_property name="ElementShortName">carry_out_list[7:0][7:0]</obj_property>
+         <obj_property name="ObjectShortName">carry_out_list[7:0][7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group1037" type="group">
+      <obj_property name="label">PSUM</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/PSUM_PE_0/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/PSUM_PE_0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/PSUM_PE_0/in_valid" type="logic">
+         <obj_property name="ElementShortName">in_valid</obj_property>
+         <obj_property name="ObjectShortName">in_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/PSUM_PE_0/reload" type="logic">
+         <obj_property name="ElementShortName">reload</obj_property>
+         <obj_property name="ObjectShortName">reload</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/PSUM_PE_0/input" type="array">
+         <obj_property name="ElementShortName">input[31:0]</obj_property>
+         <obj_property name="ObjectShortName">input[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/PSUM_PE_0/output" type="array">
+         <obj_property name="ElementShortName">output[1023:0]</obj_property>
+         <obj_property name="ObjectShortName">output[1023:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group1038" type="group">
+      <obj_property name="label">MAJ</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/in_valid" type="logic">
+         <obj_property name="ElementShortName">in_valid</obj_property>
+         <obj_property name="ObjectShortName">in_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/load_T" type="logic">
+         <obj_property name="ElementShortName">load_T</obj_property>
+         <obj_property name="ObjectShortName">load_T</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/T" type="array">
+         <obj_property name="ElementShortName">T[31:0]</obj_property>
+         <obj_property name="ObjectShortName">T[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/input" type="array">
+         <obj_property name="ElementShortName">input[1023:0]</obj_property>
+         <obj_property name="ObjectShortName">input[1023:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/output" type="array">
+         <obj_property name="ElementShortName">output[31:0]</obj_property>
+         <obj_property name="ObjectShortName">output[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/U0/\maj_1bit_vector(31)\/uMAJ_1bit/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/U0/\maj_1bit_vector(31)\/uMAJ_1bit/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/U0/\maj_1bit_vector(31)\/uMAJ_1bit/in_valid" type="logic">
+      <obj_property name="ElementShortName">in_valid</obj_property>
+      <obj_property name="ObjectShortName">in_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/U0/\maj_1bit_vector(31)\/uMAJ_1bit/T" type="array">
+      <obj_property name="ElementShortName">T[31:0]</obj_property>
+      <obj_property name="ObjectShortName">T[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/U0/\maj_1bit_vector(31)\/uMAJ_1bit/input" type="array">
+      <obj_property name="ElementShortName">input[31:0]</obj_property>
+      <obj_property name="ObjectShortName">input[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/U0/\maj_1bit_vector(31)\/uMAJ_1bit/output" type="logic">
+      <obj_property name="ElementShortName">output</obj_property>
+      <obj_property name="ObjectShortName">output</obj_property>
+   </wvobject>
+   <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/U0/\maj_1bit_vector(31)\/uMAJ_1bit/data" type="array">
+      <obj_property name="ElementShortName">data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/HDC_test/DUT/design_1_i/MAJ_PE_0/U0/\maj_1bit_vector(31)\/uMAJ_1bit/int_size" type="other">
+      <obj_property name="ElementShortName">int_size</obj_property>
+      <obj_property name="ObjectShortName">int_size</obj_property>
+   </wvobject>
+   <wvobject fp_name="group142" type="group">
+      <obj_property name="label">int_cache</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/rst" type="logic">
+         <obj_property name="ElementShortName">rst</obj_property>
+         <obj_property name="ObjectShortName">rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/addr1" type="array">
+         <obj_property name="ElementShortName">addr1[9:0]</obj_property>
+         <obj_property name="ObjectShortName">addr1[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/wr_en1" type="logic">
+         <obj_property name="ElementShortName">wr_en1</obj_property>
+         <obj_property name="ObjectShortName">wr_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/rd_en1" type="logic">
+         <obj_property name="ElementShortName">rd_en1</obj_property>
+         <obj_property name="ObjectShortName">rd_en1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/din1" type="array">
+         <obj_property name="ElementShortName">din1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">din1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/dout1" type="array">
+         <obj_property name="ElementShortName">dout1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">dout1[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/addr2" type="array">
+         <obj_property name="ElementShortName">addr2[4:0]</obj_property>
+         <obj_property name="ObjectShortName">addr2[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/wr_en2" type="logic">
+         <obj_property name="ElementShortName">wr_en2</obj_property>
+         <obj_property name="ObjectShortName">wr_en2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/rd_en2" type="logic">
+         <obj_property name="ElementShortName">rd_en2</obj_property>
+         <obj_property name="ObjectShortName">rd_en2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/din2" type="array">
+         <obj_property name="ElementShortName">din2[1023:0]</obj_property>
+         <obj_property name="ObjectShortName">din2[1023:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/dout2" type="array">
+         <obj_property name="ElementShortName">dout2[1023:0]</obj_property>
+         <obj_property name="ObjectShortName">dout2[1023:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/mem" type="array">
+         <obj_property name="ElementShortName">mem[0:4095][7:0]</obj_property>
+         <obj_property name="ObjectShortName">mem[0:4095][7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/C_S_AXIS_input_TDATA_WIDTH" type="other">
+         <obj_property name="ElementShortName">C_S_AXIS_input_TDATA_WIDTH</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXIS_input_TDATA_WIDTH</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/binary_cache_port2_data_size" type="other">
+         <obj_property name="ElementShortName">binary_cache_port2_data_size</obj_property>
+         <obj_property name="ObjectShortName">binary_cache_port2_data_size</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/int_cache_depth" type="other">
+         <obj_property name="ElementShortName">int_cache_depth</obj_property>
+         <obj_property name="ObjectShortName">int_cache_depth</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/int_cache_depth_clogb2" type="other">
+         <obj_property name="ElementShortName">int_cache_depth_clogb2</obj_property>
+         <obj_property name="ObjectShortName">int_cache_depth_clogb2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/int_cache_bytes_clogb2" type="other">
+         <obj_property name="ElementShortName">int_cache_bytes_clogb2</obj_property>
+         <obj_property name="ObjectShortName">int_cache_bytes_clogb2</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/int_size" type="other">
+         <obj_property name="ElementShortName">int_size</obj_property>
+         <obj_property name="ObjectShortName">int_size</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/int_bytes" type="other">
+         <obj_property name="ElementShortName">int_bytes</obj_property>
+         <obj_property name="ObjectShortName">int_bytes</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/line_bytes" type="other">
+         <obj_property name="ElementShortName">line_bytes</obj_property>
+         <obj_property name="ObjectShortName">line_bytes</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/int_cache_bytes" type="other">
+         <obj_property name="ElementShortName">int_cache_bytes</obj_property>
+         <obj_property name="ObjectShortName">int_cache_bytes</obj_property>
+      </wvobject>
+      <wvobject fp_name="/HDC_test/DUT/design_1_i/int_cache_0/U0/zeroes" type="array">
+         <obj_property name="ElementShortName">zeroes[6:0]</obj_property>
+         <obj_property name="ObjectShortName">zeroes[6:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
