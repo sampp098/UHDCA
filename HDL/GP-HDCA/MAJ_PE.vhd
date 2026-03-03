@@ -35,7 +35,7 @@ library xil_defaultlib;
 entity MAJ_PE is
     generic(
             binary_cache_port2_data_size: integer := 32;
-            int_size: integer := 32
+            int_size: integer := 2
     );
     port(   -- control
                 clk           : in  std_logic;
@@ -52,6 +52,9 @@ end MAJ_PE;
 architecture Behavioral of MAJ_PE is
 
 component MAJ_1bit is
+    generic(
+            int_size: integer := 32
+    );
     port(   clk           : in  std_logic;
             rst           : in  std_logic;
             in_valid      : in  std_logic;
@@ -77,6 +80,9 @@ begin
    
    maj_1bit_vector: for i in 0 to binary_cache_port2_data_size-1 generate
         uMAJ_1bit: MAJ_1bit
+            generic map(
+                int_size => int_size
+            )
             port map( 
                       clk      => clk,
                       rst      => rst,

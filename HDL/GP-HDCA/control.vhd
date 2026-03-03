@@ -444,7 +444,7 @@ begin
                         elsif opcode = inst_MAJLDL    then
                             value := inst(26 downto 0);
                             ctrl_maj_load_Ts(0) <= '1';
-                            ctrl_maj_T(26 downto 0) <= value(26 downto 0);
+                            ctrl_maj_T(int_size-1 downto 0) <= value(int_size-1 downto 0);
                             PC <= std_logic_vector(unsigned(PC)+1);
                             execute_state <= fetch;
                             rd_en2 <= '1';
@@ -528,7 +528,11 @@ begin
                                 -- set the XOR
                                 src_tmp  <= inst(25 downto 13);--source address
                                 ctrl_maj_load_Ts(0) <= '1';
-                                ctrl_maj_T(26 downto 0) <= "00000000000000"& inst(12 downto 0);
+                                if int_size < 13 then
+                                    ctrl_maj_T(int_size-1 downto 0) <= inst(int_size-1 downto 0);
+                                else
+                                    ctrl_maj_T(12 downto 0) <= inst(12 downto 0);
+                                end if;
                                 -- set the loop counter to 0
                                 LOOP_cnt <= (others=> '0');
                                 

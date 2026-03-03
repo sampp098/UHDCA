@@ -34,7 +34,7 @@ library xil_defaultlib;
 entity PSUM_PE is
     generic(
             binary_cache_port2_data_size: integer := 32;
-            int_size: integer := 32
+            int_size: integer := 2
     );
     port(   -- control
                 clk             : in  std_logic;
@@ -66,6 +66,9 @@ begin
     
     add_1bit_vector: for i in 0 to binary_cache_port2_data_size-1 generate
         uAdd_1bit: ADD_1bit
+            generic map(
+                int_size => int_size
+            )
             port map( 
                       clk      => clk,
                       rst      => rst,

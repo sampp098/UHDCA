@@ -52,7 +52,7 @@ end RAM;
 
 architecture Behavioral of RAM is
 
-type memory is array(0 to ram_depth-1) of std_logic_vector(32-1 downto 0);
+type memory is array(0 to ram_depth-1) of std_logic_vector(ram_data_size-1 downto 0);
 signal mem: memory := (others => (others => '0'));
 
 begin
