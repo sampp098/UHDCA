@@ -293,7 +293,9 @@ proc create_root_design { parentCell } {
      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
      return 1
    }
-  
+    set_property CONFIG.int_size {2} $PSUM_PE_0
+
+
   # Create instance: MAJ_PE_0, and set properties
   set block_name MAJ_PE
   set block_cell_name MAJ_PE_0
@@ -304,7 +306,9 @@ proc create_root_design { parentCell } {
      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
      return 1
    }
-  
+    set_property CONFIG.int_size {2} $MAJ_PE_0
+
+
   # Create instance: binary_cache_0, and set properties
   set block_name binary_cache
   set block_cell_name binary_cache_0
@@ -326,7 +330,10 @@ proc create_root_design { parentCell } {
      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
      return 1
    }
-    set_property CONFIG.max_cache_depth_clogb2 {10} $stream_switch_0
+    set_property -dict [list \
+    CONFIG.int_cache_depth {4} \
+    CONFIG.max_cache_depth_clogb2 {10} \
+  ] $stream_switch_0
 
 
   set_property -dict [ list \
@@ -399,7 +406,13 @@ proc create_root_design { parentCell } {
      catch {common::send_gid_msg -ssname BD::TCL -id 2096 -severity "ERROR" "Unable to referenced block <$block_name>. Please add the files for ${block_name}'s definition into the project."}
      return 1
    }
-  
+    set_property -dict [list \
+    CONFIG.int_cache_depth {4} \
+    CONFIG.int_cache_depth_clogb2 {2} \
+    CONFIG.int_size {2} \
+  ] $control_0
+
+
   set_property -dict [ list \
    CONFIG.FREQ_HZ {99999001} \
  ] [get_bd_pins /control_0/clk]
@@ -436,8 +449,9 @@ proc create_root_design { parentCell } {
      return 1
    }
     set_property -dict [list \
-    CONFIG.RAM_DEPTH {32} \
-    CONFIG.RAM_DEPTH_CLOG2 {5} \
+    CONFIG.RAM_DATA_SIZE {2} \
+    CONFIG.RAM_DEPTH {4} \
+    CONFIG.RAM_DEPTH_CLOG2 {2} \
   ] $int_ram_0
 
 
@@ -464,7 +478,7 @@ proc create_root_design { parentCell } {
 
   # Create port connections
   connect_bd_net -net MAJ_PE_0_output [get_bd_pins MAJ_PE_0/output] [get_bd_pins xlconcat_0/In2]
-  connect_bd_net -net Net [get_bd_ports clk] [get_bd_pins XOR_PE_0/clk] [get_bd_pins ROT_PE_0/clk] [get_bd_pins PSUM_PE_0/clk] [get_bd_pins MAJ_PE_0/clk] [get_bd_pins stream_switch_0/clk] [get_bd_pins stream_switch_0/s_axis_input_aclk] [get_bd_pins stream_switch_0/m_axis_output_aclk] [get_bd_pins binary_cache_0/clk] [get_bd_pins int_ram_0/clk] [get_bd_pins control_0/clk]
+  connect_bd_net -net Net [get_bd_ports clk] [get_bd_pins XOR_PE_0/clk] [get_bd_pins ROT_PE_0/clk] [get_bd_pins stream_switch_0/clk] [get_bd_pins stream_switch_0/s_axis_input_aclk] [get_bd_pins stream_switch_0/m_axis_output_aclk] [get_bd_pins binary_cache_0/clk] [get_bd_pins MAJ_PE_0/clk] [get_bd_pins PSUM_PE_0/clk] [get_bd_pins int_ram_0/clk] [get_bd_pins control_0/clk]
   connect_bd_net -net Net1 [get_bd_pins stream_switch_0/rd_en] [get_bd_pins bcache_rd/Din] [get_bd_pins intcache_rd/Din] [get_bd_pins icache_rd/Din]
   connect_bd_net -net PSUM_PE_0_output [get_bd_pins PSUM_PE_0/output] [get_bd_pins int_ram_0/din2]
   connect_bd_net -net ROT_PE_0_output [get_bd_pins ROT_PE_0/output] [get_bd_pins xlconcat_0/In1]
@@ -473,7 +487,7 @@ proc create_root_design { parentCell } {
   connect_bd_net -net bcache_wr1_Dout [get_bd_pins bcache_rd/Dout] [get_bd_pins binary_cache_0/rd_en1]
   connect_bd_net -net bcache_wr_Dout [get_bd_pins bcache_wr/Dout] [get_bd_pins binary_cache_0/wr_en1]
   connect_bd_net -net binary_cache_0_dout1 [get_bd_pins binary_cache_0/dout1] [get_bd_pins stream_switch_0/data_in1]
-  connect_bd_net -net binary_cache_0_dout2 [get_bd_pins binary_cache_0/dout2] [get_bd_pins PSUM_PE_0/input] [get_bd_pins ROT_PE_0/input] [get_bd_pins XOR_PE_0/input]
+  connect_bd_net -net binary_cache_0_dout2 [get_bd_pins binary_cache_0/dout2] [get_bd_pins ROT_PE_0/input] [get_bd_pins XOR_PE_0/input] [get_bd_pins PSUM_PE_0/input]
   connect_bd_net -net control_0_ctrl_addr1 [get_bd_pins control_0/ctrl_addr1] [get_bd_pins binary_cache_0/addr2]
   connect_bd_net -net control_0_ctrl_addr2 [get_bd_pins control_0/ctrl_addr2] [get_bd_pins int_ram_0/addr2]
   connect_bd_net -net control_0_ctrl_bcache_In_sels [get_bd_pins control_0/ctrl_bcache_In_sels] [get_bd_pins bcache_In_MUX_0/in_select]
@@ -495,7 +509,7 @@ proc create_root_design { parentCell } {
   connect_bd_net -net control_0_ctrl_xor_Load_A_nBs [get_bd_pins control_0/ctrl_xor_Load_A_nBs] [get_bd_pins XOR_PE_0/load_A_nB]
   connect_bd_net -net control_0_ctrl_xor_in_valids [get_bd_pins control_0/ctrl_xor_in_valids] [get_bd_pins XOR_PE_0/in_valid]
   connect_bd_net -net control_0_dout1 [get_bd_pins control_0/dout1] [get_bd_pins stream_switch_0/data_in3]
-  connect_bd_net -net control_0_rst [get_bd_pins control_0/rst] [get_bd_pins XOR_PE_0/rst] [get_bd_pins ROT_PE_0/rst] [get_bd_pins PSUM_PE_0/rst] [get_bd_pins MAJ_PE_0/rst] [get_bd_pins stream_switch_0/rst] [get_bd_pins stream_switch_0/s_axis_input_aresetn] [get_bd_pins stream_switch_0/m_axis_output_aresetn] [get_bd_pins binary_cache_0/rst] [get_bd_pins int_ram_0/rst]
+  connect_bd_net -net control_0_rst [get_bd_pins control_0/rst] [get_bd_pins XOR_PE_0/rst] [get_bd_pins ROT_PE_0/rst] [get_bd_pins stream_switch_0/rst] [get_bd_pins stream_switch_0/s_axis_input_aresetn] [get_bd_pins stream_switch_0/m_axis_output_aresetn] [get_bd_pins binary_cache_0/rst] [get_bd_pins MAJ_PE_0/rst] [get_bd_pins PSUM_PE_0/rst] [get_bd_pins int_ram_0/rst]
   connect_bd_net -net icache_rd_Dout [get_bd_pins icache_rd/Dout] [get_bd_pins control_0/rd_en1]
   connect_bd_net -net icache_wr_Dout [get_bd_pins icache_wr/Dout] [get_bd_pins control_0/wr_en1]
   connect_bd_net -net input_reg0_1 [get_bd_ports input_reg0] [get_bd_pins control_0/input_reg0]
